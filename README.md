@@ -1,3 +1,7 @@
+original copy of
+http://www.ira.inaf.it/centrocal/staff/Numereical-Rec-3/museum/marsagla/index.htm
+
+
 ```
 [This is the file CDROM.DOC from the original release of the
  Marsaglia Random Number CDROM.  This file, and the files in
